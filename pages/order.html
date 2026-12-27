@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявка — СтройПлюс</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+<header>
+  <a href="../index.html"><img src="../img/logo.png" alt="СтройПлюс" width="133"></a>
+  <nav><a href="../index.html">Главная</a><a href="catalog.html">Каталог</a><a href="about.html">О компании</a><a href="contacts.html">Контакты</a></nav>
+  <a id="profile-link" href="cabinet.html"><img src="../img/user.png" alt="Личный кабинет" width="80"></a>
+</header>
+<main>
+<h1 class="center">Формирование заявки</h1><form class="box" id="order"><label><b>Инструмент:</b><input name="tool" type="text" placeholder="Введите название инструмента" required list="tools"></label><datalist id="tools"></datalist><label><b>Дата:</b><input name="date" type="date" placeholder="Введите желаемую дату" required ></label><label><b>Насколько арендуете:</b><input name="days" type="number" placeholder="Введите желаемую аренду в днях (числом)" required min="1"></label><label><b>ФИО:</b><input name="fio" type="text" placeholder="Введите свое ФИО (пример: Иванов Иван Иванович)" required ></label><label><b>Телефон:</b><input name="phone" type="tel" placeholder="8(XXX)XXX-XX-XX" required pattern="8\(\d{3}\)\d{3}-\d{2}-\d{2}"></label><label><b>Способ оплаты:</b><select required><option value="">Выберите способ оплаты</option><option>Наличными</option><option>Переводом по номеру телефона</option></select></label><button class="btn">Отправить</button></form><p class="center">И мы вам перезвоним в ближайшее время</p>
+</main>
+<footer>
+  <div><b>СтройПлюс</b><small>© 2026 Все права защищены.</small></div>
+  <div><a href="../index.html">Главная</a><a href="catalog.html">Каталог</a><a href="cabinet.html">Мои заявки</a><a href="order.html">Оформить заявку</a><a href="login.html">Вход</a><a href="register.html">Регистрация</a></div>
+  <div><p>Наш телефон: 8 (800) 555-35-35</p><p>Наша почта: <b>info@stroi.plus</b></p></div>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>

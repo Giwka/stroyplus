@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Личный кабинет — СтройПлюс</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+<header>
+  <a href="../index.html"><img src="../img/logo.png" alt="СтройПлюс" width="133"></a>
+  <nav><a href="../index.html">Главная</a><a href="catalog.html">Каталог</a><a href="about.html">О компании</a><a href="contacts.html">Контакты</a></nav>
+  <a id="profile-link" href="cabinet.html"><img src="../img/user.png" alt="Личный кабинет" width="80"></a>
+</header>
+<main>
+<h1 class="lk-title">Личный кабинет</h1><div class="lk"><aside><button data-tab="0">Мои арендованные инструменты</button><button data-tab="1">История</button><button data-tab="2">Избранное</button><button data-tab="3">Настройки профиля</button></aside><section><div class="tab"><h2>Мои арендованные инструменты</h2><p id="none">Вы пока ничего не арендовали. <a href="catalog.html"><u>Перейти в каталог</u></a></p><div id="orders"></div><template id="tpl"><article class="order"><img alt=""><div><h3></h3><p></p><p></p><span class="ok">Принято</span> <em></em></div></article></template></div><div class="tab" hidden><h2>История</h2><p>Завершённых заказов пока нет.</p></div><div class="tab" hidden><h2>Избранное</h2><p>Здесь пока пусто.</p></div><div class="tab" hidden><h2>Настройки профиля</h2><form id="profile"><label>ФИО<input name="fio"></label><label>Телефон<input name="phone"></label><button class="btn">Сохранить</button></form><button class="btn out" id="logout">Выйти из аккаунта</button></div></section></div>
+</main>
+<footer>
+  <div><b>СтройПлюс</b><small>© 2026 Все права защищены.</small></div>
+  <div><a href="../index.html">Главная</a><a href="catalog.html">Каталог</a><a href="cabinet.html">Мои заявки</a><a href="order.html">Оформить заявку</a><a href="login.html">Вход</a><a href="register.html">Регистрация</a></div>
+  <div><p>Наш телефон: 8 (800) 555-35-35</p><p>Наша почта: <b>info@stroi.plus</b></p></div>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>
